@@ -4,6 +4,7 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import ParticlesBackground from '@/components/layout/ParticlesBackground';
 
 export const metadata: Metadata = {
   title: "Thilak's Digital Canvas",
@@ -30,6 +31,7 @@ export default function RootLayout({
         />
       </head>
       <body className={cn('font-body antialiased min-h-screen flex flex-col')}>
+        <ParticlesBackground />
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
